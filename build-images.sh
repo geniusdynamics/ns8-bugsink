@@ -18,10 +18,9 @@ reponame="bugsink"
 # renovate: datasource=npm packageName=corepack
 corepack_version=0.36.0
 # renovate: datasource=docker packageName=docker.io/mysql
-MYSQL_VERSION=9.7.4
+MYSQL_VERSION=9.7.4.1
 # renovate: datasource=docker packageName=docker.io/bugsink/bugsink
-BUGSINK_VERSION=2.6.3
-
+BUGSINK_VERSION=2.7.3
 # Create a new empty container image
 container=$(buildah from scratch)
 
