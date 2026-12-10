@@ -183,3 +183,14 @@ To set up translation:
 
 License
 This project is released under the GPL-3.0-or-later license. See LICENSE for details.
+
+## Metrics
+
+`imageroot/bin/export-metrics` exports Prometheus metrics through the NS8 node
+exporter (run every 5 minutes, no HTTP port is opened): `bugsink_module_info`,
+`bugsink_module_configured`, `bugsink_containers_running` and
+`bugsink_containers_total`.
+
+Metrics are on by default. Disable them per instance with
+`redis-exec HSET module/<module_id>/metrics enabled 0`, re-enable with
+`enabled 1`; `METRICS_ENABLED=0` in the module environment also disables them.
